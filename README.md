@@ -27,7 +27,7 @@ A real-world OpenEnv environment that simulates daily stock trading on Indian eq
 | Blog Post | [BLOG.md](https://huggingface.co/spaces/sarthakbiswas/stock-trader-env/blob/main/BLOG.md) |
 | Best Model (GRPO, 0.537) | [HF Hub](https://huggingface.co/sarthakbiswas/stock-trader-grpo-neural-model) |
 | Market Data (264K rows) | [HF Dataset](https://huggingface.co/datasets/sarthakbiswas/stock-trader-market-data) |
-| Training Data (10K distilled) | [HF Dataset](https://huggingface.co/datasets/sarthakbiswas/stock-trader-sft-v3) |
+| Training Data (~11K distilled) | [HF Dataset](https://huggingface.co/datasets/sarthakbiswas/stock-trader-sft-v3) |
 | GitHub | [Repository](https://github.com/sarthakbiswas97/stock-trader-env) |
 
 Built for the [Meta PyTorch OpenEnv Hackathon](https://pytorch.org/blog/openenv/) (Theme 3: World Modeling + Theme 4: Self-Improvement).
@@ -257,7 +257,7 @@ A 1.22M parameter causal transformer trained on the market data generates synthe
 | Model | Static Env | Neural Env | Method |
 |-------|-----------|-----------|--------|
 | [DeepSeek 7B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) (base) | 0.300 | 0.298 | No training |
-| [SFT v3](https://huggingface.co/sarthakbiswas/stock-trader-sft-v3-model) (distilled) | 0.399 | 0.417 | 10K reverse-distilled examples |
+| [SFT v3](https://huggingface.co/sarthakbiswas/stock-trader-sft-v3-model) (distilled) | 0.399 | 0.417 | ~11K reverse-distilled examples |
 | [GRPO v3.2](https://huggingface.co/sarthakbiswas/stock-trader-grpo-v3.2-model) ckpt-400 | - | 0.485 | RL against improved neural env |
 | **[GRPO neural](https://huggingface.co/sarthakbiswas/stock-trader-grpo-neural-model)** | **0.470** | **0.537** | **RL against neural env (best)** |
 
